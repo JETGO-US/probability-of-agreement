@@ -1,0 +1,62 @@
+{
+  "label": "simulated",
+  "modelAccuracy": 0.8,
+  "totalTrials": 10000,
+  "developmentTrials": 8000,
+  "lockedValidationTrials": 2000,
+  "seed": 20261221,
+  "theory": {
+    "automatic": {
+      "agreementRate": 1,
+      "accuracyGivenAgreement": 0.8
+    },
+    "repeat": {
+      "agreementRate": 1,
+      "accuracyGivenAgreement": 0.8
+    },
+    "independent": {
+      "agreementRate": 0.68,
+      "accuracyGivenAgreement": 0.9411764705882353
+    }
+  },
+  "development": {
+    "automatic": {
+      "agreementRate": 1,
+      "accuracyGivenAgreement": 0.793125,
+      "agreements": 8000,
+      "correctWhenAgreed": 6345
+    },
+    "repeat": {
+      "agreementRate": 1,
+      "accuracyGivenAgreement": 0.793125,
+      "agreements": 8000,
+      "correctWhenAgreed": 6345
+    },
+    "independent": {
+      "agreementRate": 0.672625,
+      "accuracyGivenAgreement": 0.9427615684816949,
+      "agreements": 5381,
+      "correctWhenAgreed": 5073
+    }
+  },
+  "validation": {
+    "automatic": {
+      "agreementRate": 1.0,
+      "accuracyGivenAgreement": 0.802,
+      "agreements": 2000,
+      "correctWhenAgreed": 1604
+    },
+    "repeat": {
+      "agreementRate": 1.0,
+      "accuracyGivenAgreement": 0.802,
+      "agreements": 2000,
+      "correctWhenAgreed": 1604
+    },
+    "independent": {
+      "agreementRate": 0.6755,
+      "accuracyGivenAgreement": 0.9400444115470022,
+      "agreements": 1351,
+      "correctWhenAgreed": 1270
+    }
+  }
+}
