@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "vite",
     "check": "node tools/check.mjs"
+    "build": "vite build"
   },
   "dependencies": {
     "katex": "0.15.6",
